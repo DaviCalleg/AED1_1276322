@@ -8,7 +8,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1068
 Data        : 20/09/2026
 Objetivo    : Verificar se os parênteses estão corretos
 Dificuldade : Média
-Uso de IA   : Foi utilizado para tirar pequenas dúvidas
+Uso de IA   : Utilizado para tirar pequenas dúvidas
 -------------------------------------------------------------------------- */
 
 typedef struct no Tnode;

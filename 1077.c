@@ -10,4 +10,50 @@ Objetivo    : Transforma uma expressão infixa em posfixa
 Dificuldade : 
 Uso de IA   : 
 -------------------------------------------------------------------------- */
-//Fazer Exercício!
+typedef struct no Tpilha;
+
+struct no{
+    char valor;
+    Tpilha * prox;
+};
+void push
+int main(){
+
+    int casos;
+    scanf("%d", &casos);
+
+    Tpilha * cabeca = malloc(sizeof(Tpilha));
+    cabeca->prox = NULL;
+
+    
+    while(casos != 0){
+        //Leitura das expressões
+        char expressao[300];
+        scanf("%s", expressao);
+        
+        int i = 0;
+        while(expressao[0] != '\0'){
+            //Se for um operando
+            if((expressao[i] <= 'A' && expressao[i] >= 'Z') || (expressao[i] <= 'a' && expressao[i] >= 'z') || (expressao[i] <= '0' && expressao[i] >= '9')){
+                push
+            }
+            //Se for um operador
+            if(expressao[i] == '+' || expressao[i] == '-' || expressao[i] == '*' || expressao[i] == '/' || expressao[i] == '^'){
+                pop
+            }
+            //Parentese
+            if(expressao[i] == '('){
+                push
+            }
+            if(expressao[i] == ')'){
+                pop
+            }
+
+
+        }
+
+
+    }
+
+    return 0;
+}

@@ -50,11 +50,10 @@ int analise_componentes(int qtd_vertices, int ** matriz){
     return componentes;
 }
 void liberar_matriz(int ** matriz, int qtd_vertices){
-    for(int i = 0; i < qtd_vertices;i++){
-        for(int j = 0; j < qtd_vertices;j++){
-            free(matriz[i][j]);
-        }
+    for(int i = 0; i < qtd_vertices; i++){
+        free(matriz[i]);
     }
+    free(matriz);
 }
 int main(){
     int qtd_casos;

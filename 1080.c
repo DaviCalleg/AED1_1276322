@@ -1,4 +1,4 @@
- /* --------------------------------------------------------------------------
+/* --------------------------------------------------------------------------
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Davi Callegario Caetano
 Linguagem   : C
@@ -12,17 +12,17 @@ Uso de IA   : Tive muitos problemas na hora de enviar o código no Beecrowd. Ent
 
 int main() {
 
-int v[100], maior, posicao, estado = 0;
+int v[100], maior, posicao;
 
 for(int i = 0; i < 100; i++){
-        scanf("%d", &v[i]); //Leitura dos valores
+    scanf("%d", &v[i]); //Leitura dos valores
 }
 
 //Maior elemento e posicao
 maior = v[0];
 posicao = 0;
 
-for(int i = 0; i < 100; i++){
+for(int i = 1; i < 100; i++){
     if(maior < v[i]){
         maior = v[i];
         posicao = i;

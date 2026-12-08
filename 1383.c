@@ -134,11 +134,8 @@ int main(){
                     }
                     if(cm == 3) aj_cm = -3; //Quando chega na coluna 3 para zerar e voltar na primeira
                 }
-                if(lm == 3) aj_cm = -3; //Quando chega na linha 3 para zerar e voltar na primeira
             }
         }
-        
-        
         printf("Instancia %d\n", (i + 1)); //Impressão final
         if(sol_linha == 1 || sol_coluna == 1 || sol_matrizes == 1){ //Se existir algum erro irá imprimir que "NAO"
             printf("NAO\n\n"); 

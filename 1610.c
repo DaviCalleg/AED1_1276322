@@ -1,5 +1,5 @@
 /* --------------------------------------------------------------------------
-Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Disciplina  : Algoritimo e Estrutura de Dados 2026S1
 Nome        : Davi Callegario Caetano
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1610

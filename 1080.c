@@ -8,7 +8,6 @@ Objetivo    : Apresentar o maior elemento e a posição dentro de um vetor de 10
 Dificuldade : Fácil
 Uso de IA   : Tive muitos problemas na hora de enviar o código no Beecrowd. Então para tentar ver o que estava de errado na saída utilizei da IA para corrigir. 
 -------------------------------------------------------------------------- */
- 
  #include <stdio.h>
 
 int main() {
